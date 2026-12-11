@@ -82,8 +82,6 @@ UI
 |:---:|:---:|
 | ![News Feed](screenshots/03-news-feed.jpg) | ![News Details](screenshots/04-news-details.jpg) |
 
-### Arabic & Dark Mode
-
 ![Arabic & Dark Mode](screenshots/05-arabic-dark-mode.jpg)
 
 
